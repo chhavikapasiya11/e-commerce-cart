@@ -1,0 +1,21 @@
+{
+  "name": "e-commerce-cart-api",
+  "version": "1.0.0",
+  "description": "REST API for e-commerce shopping cart operations",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test": "jest --runInBand"
+  },
+  "keywords": ["e-commerce", "cart", "backend", "express"],
+  "author": "Backend Developer Intern (CITS3714)",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.21.2"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "supertest": "^7.0.0"
+  }
+}
